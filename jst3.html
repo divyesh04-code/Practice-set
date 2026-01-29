@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String & Numbers</title>
+</head>
+<body>
+    <script>
+        // SECTION A – STRING FUNCTIONS
+        // 1 String ki length print karo (without trim aur with trim).
+        let str2 = " Codeat";
+        console.log(str2.length);
+        console.log(str2.trim().length)
+
+        // 2 String ko lowercase aur uppercase me convert karo.
+        let str = "Divyesh";
+        console.log(str.toUpperCase());
+        console.log(str.toLowerCase());
+
+        // 3 trim(), trimStart(), trimEnd() ka use karke output dikhao.
+        let str1 = " Divyesh ";
+        console.log(str1.trim());
+        console.log(str1.trimStart());
+        console.log(str1.trimEnd());
+
+        // 4 India word ko Bharat se replace karo.
+        let str3 = "India is my country";
+        console.log(str3.replace("India" , "Bharat"));
+
+        // 5 apple apple apple me apple ko mango se replaceAll karo.
+        let str4 = "apple apple apple";
+        console.log(str4.replaceAll("apple" , "mango"));
+
+        // 6 Check karo Java word string me include hota hai ya nahi.
+        let str5 = "Java is a Backend lang";
+        console.log(str5.includes("Java"));
+
+        // 7 JavaScript me Script ka indexOf nikaalo.
+        let str6 = "Javascript";
+        console.log(str6.indexOf("scrip"));
+
+        // 8 slice(0,4) aur substring(4,10) ka output print karo.
+        let str7 = "DivyeshBaviskar";
+        console.log(str7.slice(0,4));
+        console.log(str7.substring(4,10));
+
+        // 9 String ko split karke array banao aur join se wapas string banao.
+        let str8 = "divyesh, pavan, vivek";
+        console.log(str8.split(","));
+        // console.log(str8.join(" | "));
+
+        // 10 startsWith, endsWith, charAt, repeat ka use dikhao
+        let str9 = "Divyesh Baviskar";
+        console.log(str9.startsWith("Div"));
+        console.log(str9.endsWith("avi"));
+        console.log(str9.charAt(4));
+        console.log(str9.repeat(4));
+
+
+        // SECTION B – NUMBER FUNCTIONS
+        // 1 Number(), parseInt(), parseFloat ka output likho.
+        let num1 = 645.3667;
+        console.log(Number(num1));
+        console.log(parseInt(num1))
+        console.log(parseFloat(num1));
+
+        // 2 abc, 10.555, 10c ke saath Number aur parseInt ka result print karo.
+        console.log(Number("abc"));
+        console.log(parseInt("abc"));
+        console.log(Number(10.555));
+        console.log(parseInt(10.555));
+        console.log(Number("10c"));
+        console.log(parseInt("10c"));
+        
+        // 3 parseFloat('30.56') aur parseFloat('30c') ka output likho.
+        console.log(parseFloat('30.56'));
+        console.log(parseFloat('30c'));
+
+        // 4 isNaN ko 20, 20.30, '20', 'abc' par apply karo.
+        console.log(isNaN(20));
+        console.log(isNaN(20.30));
+        console.log(isNaN('20'));
+        console.log(isNaN('abc'));
+
+        // 5 toFixed(3) aur toPrecision(4) ka difference dikhao.
+        let num5 = 24.78453;
+        console.log(num5.toFixed(3));
+        console.log(num5.toPrecision(4));
+
+        // 6 '499.99' ko number me convert karke 10 add karo.
+        let num6 = '499.99';
+        console.log(Number(num6));
+        console.log(Number(num6)+10);
+
+        // 7 Number.isNaN aur isNaN ka difference output ke saath dikhao.
+        console.log(Number.isNaN("abc"));
+        console.log(isNaN("abc"));
+
+        // 8 '50px' se sirf number nikaalo.
+        console.log(parseInt("50px"));
+
+        // SECTION C – MATH FUNCTIONS
+        // 1 Math.floor, Math.ceil, Math.round, Math.trunc ka output likho.
+        console.log(Math.floor(4.687));
+        console.log(Math.ceil(4.687));
+        console.log(Math.round(4.687));
+
+        // 2 1 se 10 ke beech random number generate karo.
+        console.log(Math.random());
+
+        // 3 Math.max aur Math.min ka use dikhao.
+        console.log(Math.max(56, 87, 26, 44, 18));
+        console.log(Math.min(56, 87, 26, 44, 18));
+
+        // 4 Negative number ko positive me convert karo.
+        let mat4 = -65;
+        console.log(Math.abs(mat4));
+
+        // 5 4 ka power 3 nikaalo.
+        console.log(Math.pow(5,3));
+        console.log(Math.pow(4,3));
+
+        // 6 25 ka square root nikaalo.
+        console.log(Math.sqrt(25));
+
+        // 7 Radius 7 ka circle ka area nikaalo (Math.PI use karo).
+        // console.log(Math.PI(r * 7));
+
+    </script>
+</body>
+</html>
